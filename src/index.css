@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+:root {
+  font-family: 'Inter', system-ui, sans-serif;
+  line-height: 1.5;
+  color: #1f1f1f;
+  background-color: #f5f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  background: #ffffff;
+  border-bottom: 1px solid #e6e8ef;
+}
+
+.app-title {
+  margin: 0;
+}
+
+.app-content {
+  padding: 24px 16px 48px;
+}
+
+.content-container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.app-footer {
+  text-align: center;
+  background: transparent;
+  color: #6f7482;
+}
+
+.param-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.admin-shell {
+  min-height: 100vh;
+}
+
+.admin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  background: #ffffff;
+  border-bottom: 1px solid #e6e8ef;
+}
+
+.admin-body {
+  min-height: calc(100vh - 80px);
+}
+
+.admin-sider {
+  background: #ffffff;
+  border-right: 1px solid #e6e8ef;
+}
+
+.admin-menu {
+  background: transparent;
+  border: none;
+  padding: 12px;
+}
+
+.admin-content {
+  padding: 0 24px 40px;
+}
+
+.admin-breadcrumb {
+  margin: 16px 0 8px;
+}
